@@ -1,0 +1,5 @@
+{
+  "name": "GrabFood Clone",
+  "description": "A full-stack food delivery platform with multi-role support (Admin, Owner, Customer, Rider).",
+  "requestFramePermissions": []
+}
